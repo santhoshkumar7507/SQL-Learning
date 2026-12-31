@@ -48,3 +48,18 @@ SQL-Learning/
 1. Start from [Day 1](Day%201.md) and follow the notes sequentially, or jump directly to a topic from the curriculum tables above.
 2. Run the sample table creation and `INSERT` statements in your preferred SQL environment (PostgreSQL, MySQL, SQLite, etc.).
 3. Note that a few examples highlight PostgreSQL-specific syntax (such as `ILIKE` in Day 2 and `FILTER` in Day 7); portable alternatives like `CASE WHEN` are noted alongside them.
+
+## Quick Reference
+
+| Comparison | Key Distinction | Covered In |
+| --- | --- | --- |
+| `WHERE` vs `HAVING` | `WHERE` filters individual rows before grouping; `HAVING` filters grouped results after `GROUP BY` | [Day 6](Day%206.md), [Day 7](Day%207.md) |
+| `INNER JOIN` vs `LEFT JOIN` | `INNER JOIN` returns only matching rows; `LEFT JOIN` keeps all rows from the left table | [Day 8](Day%208.md) |
+| `EXISTS` vs `IN` | `EXISTS` checks for row existence in correlated subqueries; `IN` matches against a result list | [Day 12](Day%2012.md) |
+| CTE vs Subquery | CTEs (`WITH`) name intermediate results for readability and reuse across joins/steps | [Day 13](Day%2013.md) |
+| `UNION` vs `UNION ALL` | `UNION` removes duplicate rows; `UNION ALL` preserves all rows including duplicates | [Day 14](Day%2014.md) |
+
+## Next Steps
+
+- Complete Days 15–20 to finish the 20-day SQL learning series.
+- Keep updating the curriculum table and progress counter as new daily notes are added.
