@@ -21,3 +21,15 @@ A structured, hands-on collection of daily SQL notes covering fundamentals throu
 | [Day 5](Day%205.md) | Aggregate Functions | `COUNT()`, `SUM()`, `AVG()`, `MIN()`, `MAX()`, aggregates with `WHERE` |
 | [Day 6](Day%206.md) | `GROUP BY` & `HAVING` | Single/multi-column grouping, `HAVING`, `WHERE` vs `HAVING` |
 | [Day 7](Day%207.md) | Advanced `GROUP BY`, `HAVING` & Revision | `COUNT(DISTINCT)`, conditional aggregation (`CASE WHEN` & PostgreSQL `FILTER`), interview mistakes |
+
+### JOINs, Subqueries, CTEs & Set Operators (Days 8–14)
+
+| Day | Topic | Key Concepts |
+| --- | --- | --- |
+| [Day 8](Day%208.md) | SQL `JOIN`s (Part 1) | `INNER JOIN`, `LEFT JOIN` (`LEFT OUTER JOIN`), comparing join results |
+| [Day 9](Day%209.md) | SQL `JOIN`s (Part 2) | `RIGHT JOIN`, `FULL OUTER JOIN`, `SELF JOIN`, `CROSS JOIN` |
+| [Day 10](Day%2010.md) | Real-World & Multi-Table `JOIN`s | Relational schemas (`employees`, `departments`, `projects`, `employee_projects`), `JOIN` + `WHERE`/`GROUP BY`/`HAVING` |
+| [Day 11](Day%2011.md) | SQL Subqueries (Part 1) | Single-row subqueries, `IN`, `NOT IN`, `ANY`, `ALL` |
+| [Day 12](Day%2012.md) | Correlated Subqueries & `EXISTS` | Correlated subqueries, `EXISTS`, `NOT EXISTS`, `EXISTS` vs `IN`, interview problems |
+| [Day 13](Day%2013.md) | Common Table Expressions (CTEs) | `WITH` syntax, CTE vs subquery, `GROUP BY` with CTE, multiple CTEs, CTE with `JOIN` |
+| [Day 14](Day%2014.md) | SQL Set Operators | `UNION`, `UNION ALL`, `INTERSECT`, `EXCEPT`, compatibility rules |
