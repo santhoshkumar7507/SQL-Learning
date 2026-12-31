@@ -33,3 +33,18 @@ A structured, hands-on collection of daily SQL notes covering fundamentals throu
 | [Day 12](Day%2012.md) | Correlated Subqueries & `EXISTS` | Correlated subqueries, `EXISTS`, `NOT EXISTS`, `EXISTS` vs `IN`, interview problems |
 | [Day 13](Day%2013.md) | Common Table Expressions (CTEs) | `WITH` syntax, CTE vs subquery, `GROUP BY` with CTE, multiple CTEs, CTE with `JOIN` |
 | [Day 14](Day%2014.md) | SQL Set Operators | `UNION`, `UNION ALL`, `INTERSECT`, `EXCEPT`, compatibility rules |
+
+## Repository Structure
+
+```text
+SQL-Learning/
+├── README.md          # Overview, progress, and curriculum index
+├── Day 1.md – Day 7.md   # SQL foundations, filtering, aggregates, GROUP BY & HAVING
+└── Day 8.md – Day 14.md  # JOINs, subqueries, EXISTS, CTEs, and set operators
+```
+
+## How to Use These Notes
+
+1. Start from [Day 1](Day%201.md) and follow the notes sequentially, or jump directly to a topic from the curriculum tables above.
+2. Run the sample table creation and `INSERT` statements in your preferred SQL environment (PostgreSQL, MySQL, SQLite, etc.).
+3. Note that a few examples highlight PostgreSQL-specific syntax (such as `ILIKE` in Day 2 and `FILTER` in Day 7); portable alternatives like `CASE WHEN` are noted alongside them.
