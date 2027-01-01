@@ -88,6 +88,17 @@ From [Day 6](Day%206.md) — SQL processes clauses logically in this order, not 
 6. `ORDER BY` — Sort results
 7. `LIMIT` / `OFFSET` — Restrict and skip rows
 
+### `JOIN` Types at a Glance
+
+| `JOIN` | What It Returns | Covered In |
+| --- | --- | --- |
+| **`INNER JOIN`** | Matching rows only | [Day 8](Day%208.md) |
+| **`LEFT JOIN`** | All left rows + matching right rows | [Day 8](Day%208.md) |
+| **`RIGHT JOIN`** | All right rows + matching left rows | [Day 9](Day%209.md) |
+| **`FULL OUTER JOIN`** | All rows from both tables | [Day 9](Day%209.md) |
+| **`SELF JOIN`** | A table joined with itself | [Day 9](Day%209.md) |
+| **`CROSS JOIN`** | Every possible combination of rows | [Day 9](Day%209.md) |
+
 ---
 
 ## Next Steps
