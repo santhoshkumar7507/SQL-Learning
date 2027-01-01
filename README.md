@@ -126,3 +126,7 @@ Both `SELECT` statements must have the **same number of columns**, **compatible 
 
 - Complete Days 15–20 to finish the 20-day SQL learning series.
 - Keep updating the curriculum table and progress counter as new daily notes are added.
+
+---
+
+> Happy querying! Consistency beats cramming—one day at a time.
