@@ -74,7 +74,19 @@ SQL-Learning/
 | `INNER JOIN` vs `LEFT JOIN` | `INNER JOIN` returns only matching rows; `LEFT JOIN` keeps all rows from the left table | [Day 8](Day%208.md) |
 | `EXISTS` vs `IN` | `EXISTS` checks for row existence in correlated subqueries; `IN` matches against a result list | [Day 12](Day%2012.md) |
 | CTE vs Subquery | CTEs (`WITH`) name intermediate results for readability and reuse across joins/steps | [Day 13](Day%2013.md) |
-| `UNION` vs `UNION ALL` | `UNION` removes duplicate rows; `UNION ALL` preserves all rows including duplicates | [Day 14](Day%2014.md)
+| `UNION` vs `UNION ALL` | `UNION` removes duplicate rows; `UNION ALL` preserves all rows including duplicates | [Day 14](Day%2014.md) |
+
+### Logical SQL Execution Order
+
+From [Day 6](Day%206.md) — SQL processes clauses logically in this order, not top-to-bottom as written:
+
+1. `FROM` / `JOIN` — Identify tables and combine them
+2. `WHERE` — Filter individual rows
+3. `GROUP BY` — Group rows
+4. `HAVING` — Filter grouped results
+5. `SELECT` — Choose output columns
+6. `ORDER BY` — Sort results
+7. `LIMIT` / `OFFSET` — Restrict and skip rows
 
 ---
 
