@@ -49,6 +49,8 @@ SQL-Learning/
 2. Run the sample table creation and `INSERT` statements in your preferred SQL environment (PostgreSQL, MySQL, SQLite, etc.).
 3. Note that a few examples highlight PostgreSQL-specific syntax (such as `ILIKE` in Day 2 and `FILTER` in Day 7); portable alternatives like `CASE WHEN` are noted alongside them.
 
+---
+
 ## Quick Reference
 
 | Comparison | Key Distinction | Covered In |
