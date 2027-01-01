@@ -4,7 +4,7 @@ A structured, hands-on collection of daily SQL notes covering fundamentals throu
 
 ## Progress
 
-- **Completed:** 14 / 20 days (`Day 1.md` – `Day 14.md`)
+- **Completed:** 14 / 20 days (70%) — `Day 1.md` through `Day 14.md`
 - **SQL Focus:** Standard SQL with occasional PostgreSQL-specific tips (such as `ILIKE` and `FILTER`)
 - **Format:** One Markdown file per day with step-by-step explanations, query examples, and common mistakes to avoid
 
@@ -19,7 +19,7 @@ A structured, hands-on collection of daily SQL notes covering fundamentals throu
 | [Day 3](Day%203.md) | `DISTINCT`, `ORDER BY`, `LIMIT`, `OFFSET` | Removing duplicates, multi-column sorting (`ASC`/`DESC`), pagination |
 | [Day 4](Day%204.md) | `NULL` Handling | Meaning of `NULL`, `IS NULL`, `IS NOT NULL`, common interview trap |
 | [Day 5](Day%205.md) | Aggregate Functions | `COUNT()`, `SUM()`, `AVG()`, `MIN()`, `MAX()`, aggregates with `WHERE` |
-| [Day 6](Day%206.md) | `GROUP BY` & `HAVING` | Single/multi-column grouping, `HAVING`, `WHERE` vs `HAVING` |
+| [Day 6](Day%206.md) | `GROUP BY` & `HAVING` | Single/multi-column grouping, `HAVING`, `WHERE` vs `HAVING`, SQL execution order |
 | [Day 7](Day%207.md) | Advanced `GROUP BY`, `HAVING` & Revision | `COUNT(DISTINCT)`, conditional aggregation (`CASE WHEN` & PostgreSQL `FILTER`), interview mistakes |
 
 ### JOINs, Subqueries, CTEs & Set Operators (Days 8–14)
@@ -31,7 +31,7 @@ A structured, hands-on collection of daily SQL notes covering fundamentals throu
 | [Day 10](Day%2010.md) | Real-World & Multi-Table `JOIN`s | Relational schemas (`employees`, `departments`, `projects`, `employee_projects`), `JOIN` + `WHERE`/`GROUP BY`/`HAVING` |
 | [Day 11](Day%2011.md) | SQL Subqueries (Part 1) | Single-row subqueries, `IN`, `NOT IN`, `ANY`, `ALL` |
 | [Day 12](Day%2012.md) | Correlated Subqueries & `EXISTS` | Correlated subqueries, `EXISTS`, `NOT EXISTS`, `EXISTS` vs `IN`, interview problems |
-| [Day 13](Day%2013.md) | Common Table Expressions (CTEs) | `WITH` syntax, CTE vs subquery, `GROUP BY` with CTE, multiple CTEs, CTE with `JOIN` |
+| [Day 13](Day%2013.md) | Common Table Expressions (CTEs) | `WITH` syntax, CTE vs subquery, `GROUP BY` with CTE, multiple CTEs, CTE with `JOIN`, `WITH RECURSIVE` |
 | [Day 14](Day%2014.md) | SQL Set Operators | `UNION`, `UNION ALL`, `INTERSECT`, `EXCEPT`, compatibility rules |
 
 ## Repository Structure
