@@ -34,6 +34,19 @@ A structured, hands-on collection of daily SQL notes covering fundamentals throu
 | [Day 13](Day%2013.md) | Common Table Expressions (CTEs) | `WITH` syntax, CTE vs subquery, `GROUP BY` with CTE, multiple CTEs, CTE with `JOIN`, `WITH RECURSIVE` |
 | [Day 14](Day%2014.md) | SQL Set Operators | `UNION`, `UNION ALL`, `INTERSECT`, `EXCEPT`, compatibility rules |
 
+## Key Topics Covered
+
+- [x] SQL command categories (`DDL`, `DML`, `DQL`, `DCL`, `TCL`)
+- [x] Filtering rows with `WHERE`, logical operators, and pattern matching
+- [x] Deduplication, sorting, and pagination (`DISTINCT`, `ORDER BY`, `LIMIT`, `OFFSET`)
+- [x] `NULL` handling (`IS NULL`, `IS NOT NULL`) and interview traps
+- [x] Aggregate functions (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`), `GROUP BY`, `HAVING`, and conditional aggregation
+- [x] Combining tables with `INNER`, `LEFT`, `RIGHT`, `FULL OUTER`, `SELF`, and `CROSS JOIN`
+- [x] Single-row, multi-row, and correlated subqueries (`IN`, `NOT IN`, `ANY`, `ALL`, `EXISTS`, `NOT EXISTS`)
+- [x] Common Table Expressions (`WITH` and `WITH RECURSIVE`)
+- [x] Set operators (`UNION`, `UNION ALL`, `INTERSECT`, `EXCEPT`)
+- [ ] Days 15–20 (upcoming)
+
 ## Repository Structure
 
 ```text
