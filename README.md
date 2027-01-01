@@ -57,7 +57,9 @@ SQL-Learning/
 | `INNER JOIN` vs `LEFT JOIN` | `INNER JOIN` returns only matching rows; `LEFT JOIN` keeps all rows from the left table | [Day 8](Day%208.md) |
 | `EXISTS` vs `IN` | `EXISTS` checks for row existence in correlated subqueries; `IN` matches against a result list | [Day 12](Day%2012.md) |
 | CTE vs Subquery | CTEs (`WITH`) name intermediate results for readability and reuse across joins/steps | [Day 13](Day%2013.md) |
-| `UNION` vs `UNION ALL` | `UNION` removes duplicate rows; `UNION ALL` preserves all rows including duplicates | [Day 14](Day%2014.md) |
+| `UNION` vs `UNION ALL` | `UNION` removes duplicate rows; `UNION ALL` preserves all rows including duplicates | [Day 14](Day%2014.md)
+
+--- |
 
 ## Next Steps
 
