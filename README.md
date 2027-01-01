@@ -99,6 +99,19 @@ From [Day 6](Day%206.md) — SQL processes clauses logically in this order, not 
 | **`SELF JOIN`** | A table joined with itself | [Day 9](Day%209.md) |
 | **`CROSS JOIN`** | Every possible combination of rows | [Day 9](Day%209.md) |
 
+### Set Operators at a Glance
+
+From [Day 14](Day%2014.md):
+
+| Operator | Result |
+| --- | --- |
+| **`UNION`** | Combines results and removes duplicates |
+| **`UNION ALL`** | Combines results and keeps duplicates |
+| **`INTERSECT`** | Returns only rows common to both queries |
+| **`EXCEPT`** | Returns rows from the first query not present in the second (order matters) |
+
+Both `SELECT` statements must have the **same number of columns**, **compatible data types**, and **matching column positions**.
+
 ---
 
 ## Next Steps
