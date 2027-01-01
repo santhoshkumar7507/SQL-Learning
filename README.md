@@ -112,6 +112,14 @@ From [Day 14](Day%2014.md):
 
 Both `SELECT` statements must have the **same number of columns**, **compatible data types**, and **matching column positions**.
 
+### Common Interview Traps
+
+- **`NULL` comparisons ([Day 4](Day%204.md)):** Use `IS NULL` / `IS NOT NULL` instead of `= NULL` or `!= NULL`.
+- **Aggregates in `WHERE` ([Day 7](Day%207.md)):** Put aggregate conditions in `HAVING`, not `WHERE`.
+- **Ungrouped columns ([Day 7](Day%207.md)):** Every selected column with `GROUP BY` must be grouped or wrapped in an aggregate function.
+- **Recursive CTE termination ([Day 13](Day%2013.md)):** Always include a stopping condition in a `WITH RECURSIVE` query.
+- **Set operator column mismatch ([Day 14](Day%2014.md)):** Both queries in `UNION` / `INTERSECT` / `EXCEPT` must match in column count, order, and compatible types.
+
 ---
 
 ## Next Steps
