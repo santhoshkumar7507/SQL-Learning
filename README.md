@@ -43,6 +43,8 @@ SQL-Learning/
 └── Day 8.md – Day 14.md  # JOINs, subqueries, EXISTS, CTEs, and set operators
 ```
 
+---
+
 ## How to Use These Notes
 
 1. Start from [Day 1](Day%201.md) and follow the notes sequentially, or jump directly to a topic from the curriculum tables above.
@@ -61,7 +63,7 @@ SQL-Learning/
 | CTE vs Subquery | CTEs (`WITH`) name intermediate results for readability and reuse across joins/steps | [Day 13](Day%2013.md) |
 | `UNION` vs `UNION ALL` | `UNION` removes duplicate rows; `UNION ALL` preserves all rows including duplicates | [Day 14](Day%2014.md)
 
---- |
+---
 
 ## Next Steps
 
